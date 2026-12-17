@@ -137,11 +137,11 @@ public class LoginActivity extends AppCompatActivity implements LoaderCallbacks<
         // Check for a valid email address.
         if (TextUtils.isEmpty(phone)) {
             mPhoneView.setError(getString(R.string.error_field_required));
-            focusView = mPasswordView;
+            focusView = mPhoneView;
             cancel = true;
         } else if (!isPhoneValid(phone)) {
             mPhoneView.setError(getString(R.string.error_invalid_email));
-            focusView = mPasswordView;
+            focusView = mPhoneView;
             cancel = true;
         }
 
@@ -244,7 +244,7 @@ public class LoginActivity extends AppCompatActivity implements LoaderCallbacks<
             cancel = true;
         } else if (!isPhoneValid(phone)) {
             mPhoneView.setError(getString(R.string.error_invalid_email));
-            focusView = mPasswordView;
+            focusView = mPhoneView;
             cancel = true;
         }
         // Check for a valid email address.
